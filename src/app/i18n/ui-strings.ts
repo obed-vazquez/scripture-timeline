@@ -91,6 +91,17 @@ const ES = {
   popupBlocked: 'No se pudo abrir la ventana de impresión. Permite las ventanas emergentes para este sitio.',
   reviewMode: 'Modo revisión',
   reviewSummary: 'textos pendientes de revisión',
+  vaultHome: 'Inicio',
+  vaultHomeTitle: 'Volver al menú principal del Vault',
+  vaultSwitch: 'Cambiar de vista',
+  vaultGoTo: 'Ir a',
+  vaultMenu: 'Menú principal del Vault',
+  vaultCurrent: '(vista actual)',
+  vaultDocs: 'Documentación Doctrinal',
+  vaultTree: 'Árbol de posturas y creencias',
+  vaultTimeline: 'Línea del tiempo bíblica',
+  vaultTable: 'Origen del texto bíblico',
+  vaultBooks: 'Libros de la Biblia',
 };
 
 export type UiKey = keyof typeof ES;
@@ -185,6 +196,17 @@ const EN: Record<UiKey, string> = {
   popupBlocked: 'The print window could not be opened. Please allow pop-ups for this site.',
   reviewMode: 'Review mode',
   reviewSummary: 'texts pending review',
+  vaultHome: 'Home',
+  vaultHomeTitle: 'Back to the Vault main menu',
+  vaultSwitch: 'Switch view',
+  vaultGoTo: 'Go to',
+  vaultMenu: 'Vault main menu',
+  vaultCurrent: '(current view)',
+  vaultDocs: 'Doctrinal Documentation',
+  vaultTree: 'Tree of positions and beliefs',
+  vaultTimeline: 'Scripture Timeline',
+  vaultTable: 'Origin of the biblical text',
+  vaultBooks: 'Books of the Bible',
 };
 
 export const UI_STRINGS: Record<Lang, Record<UiKey, string>> = { es: ES, en: EN };

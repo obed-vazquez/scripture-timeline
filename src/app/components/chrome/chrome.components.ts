@@ -2,6 +2,7 @@ import {
   ChangeDetectionStrategy, Component, ElementRef, computed, effect, forwardRef, inject, output, signal, untracked, viewChild,
 } from '@angular/core';
 import { IconComponent } from './icon.component';
+import { VaultNavComponent } from './vault-nav.component';
 import { NavigationService } from '../../services/navigation.service';
 import { I18nService } from '../../services/i18n.service';
 import { ThemeService } from '../../services/theme.service';
@@ -19,16 +20,19 @@ const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
 @Component({
   selector: 'tl-top-bar',
   standalone: true,
-  imports: [IconComponent, forwardRef(() => FilterPanelComponent)],
+  imports: [IconComponent, VaultNavComponent, forwardRef(() => FilterPanelComponent)],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <header class="topbar">
-      <button type="button" class="brand" (click)="nav.home()" [attr.aria-label]="i18n.t('home')">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 2.5v19 M6.5 8h11" /></svg>
-        </span>
-        <span class="brand-name">{{ i18n.t('appTitle') }}</span>
-      </button>
+      <div class="topbar-start">
+        <tl-vault-nav />
+        <button type="button" class="brand" (click)="nav.home()" [attr.aria-label]="i18n.t('home')">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2.5v19 M6.5 8h11" /></svg>
+          </span>
+          <span class="brand-name">{{ i18n.t('appTitle') }}</span>
+        </button>
+      </div>
 
       <div class="era-pill-slot">
         @if (era(); as e) {
