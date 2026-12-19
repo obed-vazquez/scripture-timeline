@@ -29,6 +29,14 @@
   pointer-events: none;
 }
 .topbar > * { pointer-events: auto; }
+/* Navegación del Vault + marca, juntas a la izquierda. */
+.topbar-start {
+  justify-self: start;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
 .brand {
   justify-self: start;
   display: flex;
@@ -483,7 +491,8 @@ body.is-portrait .topbar {
   grid-template-areas: 'brand . tools' 'era era era';
   row-gap: 8px; /* the row is PORTRAIT_ERA_ROW tall in the stage's insets */
 }
-body.is-portrait .brand { grid-area: brand; min-width: 0; white-space: nowrap; }
+body.is-portrait .topbar-start { grid-area: brand; }
+body.is-portrait .brand { min-width: 0; white-space: nowrap; }
 body.is-portrait .brand-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 body.is-portrait .tool-label { display: none; }
 body.is-portrait .tools { grid-area: tools; }

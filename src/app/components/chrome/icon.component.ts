@@ -25,6 +25,14 @@ const PATHS: Record<string, string> = {
   play: 'M7 4.5v15l12.5-7.5z',
   target: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M12 12h.01',
   more: 'M5 12h.01 M12 12h.01 M19 12h.01',
+  // Navegación del Vault (mismos trazos que recursos/compartido/nav-vault.js del Vault).
+  chevronDown: 'M6 9l6 6 6-6',
+  vaultMenu: 'M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h6v6h-6z',
+  vaultDocs: 'M4 4.5h6a2 2 0 0 1 2 2V20a1.5 1.5 0 0 0-1.5-1.5H4z M20 4.5h-6a2 2 0 0 0-2 2V20a1.5 1.5 0 0 1 1.5-1.5H20z',
+  vaultTree: 'M12 21v-7 M12 14l-5-4 M12 14l5-4 M7 10V6 M17 10V6 M5 6h4 M15 6h4 M10 3h4',
+  vaultTimeline: 'M3 12h18 M7 9v6 M12 7v10 M17 9v6',
+  vaultTable: 'M4 5h16v14H4z M4 10h16 M4 15h16 M10 5v14',
+  vaultBooks: 'M3 5h5l4 7h9 M3 12h9 M3 19h5l4-7',
 };
 
 @Component({
